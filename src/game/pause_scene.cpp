@@ -88,4 +88,8 @@ void PauseScene::renderUI() {
 
 void PauseScene::render() {}
 
+void PauseScene::exit() {
+    exitGame();
+}
+
 } // namespace aren

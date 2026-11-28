@@ -95,6 +95,9 @@ void IngameScene::update(float dt) {
             Game::removeScene<IngameScene>();
         } else if (Game::getScene<PauseScene>() == nullptr && Game::getScene<TransitionScene>() == nullptr) {
             Game::addScene<PauseScene>();
+            if (m_world->m_name == SUPER_CONSTELLATION) {
+                Game::getScene<PauseScene>()->exit();
+            }
         }
     }
 
